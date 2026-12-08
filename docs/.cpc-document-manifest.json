@@ -1,17 +1,17 @@
 {
   "files": [
     ".nojekyll",
-    "cpc-ui-state.ico",
+    "cpc_ui_state.ico",
     "favicon.ico",
     "index.html",
     "index.webp",
     "logo.png",
     "images/architecture.svg",
     "images/dataflow.svg",
-    "images/embed-vs-launch.svg",
+    "images/embed_vs_launch.svg",
     "images/files.svg",
     "images/hero.svg",
     "images/startup.svg",
-    "images/themes-contact-sheet.webp"
+    "images/themes_contact_sheet.webp"
   ]
 }
